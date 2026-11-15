@@ -406,7 +406,7 @@ PrefabInstance:
       objectReference: {fileID: 5838100647590093821}
     - target: {fileID: 3630181100672211445, guid: 0504676d6c7e36643abf99e81d9934ec, type: 3}
       propertyPath: spawnChance
-      value: 0.9
+      value: 0.35
       objectReference: {fileID: 0}
     - target: {fileID: 3630181100672211445, guid: 0504676d6c7e36643abf99e81d9934ec, type: 3}
       propertyPath: playerCamera
@@ -418,7 +418,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3630181100672211445, guid: 0504676d6c7e36643abf99e81d9934ec, type: 3}
       propertyPath: spawnInterval
-      value: 10
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3901079663907389908, guid: 0504676d6c7e36643abf99e81d9934ec, type: 3}
       propertyPath: m_Name
