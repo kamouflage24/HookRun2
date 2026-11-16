@@ -13,6 +13,7 @@ using System.Data.Common;
 
 
 
+
 public class Fishing : MonoBehaviour
 {
     [Header("fishing elements")]
@@ -67,6 +68,7 @@ public class Fishing : MonoBehaviour
 
     private GameObject activeBobber;
     private GameObject caughtFish;
+    private Coroutine bitRoutine;
     private bool isInspectingCatch;
     // Update is called once per frame
 
@@ -121,6 +123,21 @@ public class Fishing : MonoBehaviour
     }
     void Update()
     {
+        if(HavenManager.Instance != null && HavenManager.Instance.IsInSafeHaven)
+        {
+            isCharging = false;
+            chargeTimer = 0f;
+            if(castIndicator != null)
+            {
+                castIndicator.enabled = false;
+            }
+            if(activeBobber != null)
+            {
+                Reeling();
+                canCast = true;
+            }
+            return;
+        }
         HandleCasting();
         if(!isCharging && activeBobber != null && castIndicator != null){
             castIndicator.SetPosition(0, transform.position);
@@ -348,12 +365,13 @@ public class Fishing : MonoBehaviour
         
 
         
-        StartCoroutine(StartBite());
+        bitRoutine = StartCoroutine(StartBite());
         Debug.Log("Hit da water!!");
     }
     private IEnumerator StartBite(){
         float delay = Random.Range(minBiteDelay, maxBiteDelay);
         yield return new WaitForSeconds(delay);
+        bitRoutine = null;
         if(activeBobber == null){
             yield break;
         }
@@ -364,6 +382,11 @@ public class Fishing : MonoBehaviour
          }
     }
     void Reeling(){
+        if(bitRoutine != null)
+        {
+            StopCoroutine(bitRoutine);
+            bitRoutine = null;
+        }
         Bobber bobberScript = activeBobber != null ? activeBobber.GetComponent<Bobber>() : null;
         if(bobberScript != null){
             bobberScript.Landed -= HandleBobberLanded;

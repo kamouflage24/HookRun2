@@ -25,6 +25,10 @@ public class PufferFishSpawn : MonoBehaviour
         {
             return;
         }
+        if(HavenManager.Instance != null && HavenManager.Instance.IsInSafeHaven)
+        {
+            return;
+        }
         timer += Time.deltaTime;
         if(timer >= spawnInterval)
         {

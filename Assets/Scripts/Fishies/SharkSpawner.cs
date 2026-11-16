@@ -37,6 +37,10 @@ public class SharkSpawner : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if(HavenManager.Instance != null && HavenManager.Instance.IsInSafeHaven)
+        {
+            return;
+        }
         timer += Time.deltaTime;
         if(timer >= spawnInterval)
         {

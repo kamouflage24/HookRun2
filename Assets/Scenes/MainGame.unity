@@ -910,7 +910,7 @@ PrefabInstance:
       objectReference: {fileID: 1054662584}
     - target: {fileID: 3468732168123042620, guid: ab34ff24223b2bf44bae34e5580f73c2, type: 3}
       propertyPath: spawnChance
-      value: 0.1
+      value: 0.9
       objectReference: {fileID: 0}
     - target: {fileID: 3468732168123042620, guid: ab34ff24223b2bf44bae34e5580f73c2, type: 3}
       propertyPath: playerCamera
@@ -922,7 +922,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3468732168123042620, guid: ab34ff24223b2bf44bae34e5580f73c2, type: 3}
       propertyPath: spawnInterval
-      value: 20
+      value: 5.3
       objectReference: {fileID: 0}
     - target: {fileID: 3964375843394973539, guid: ab34ff24223b2bf44bae34e5580f73c2, type: 3}
       propertyPath: m_text
@@ -1115,10 +1115,80 @@ PrefabInstance:
       insertIndex: 0
       addedObject: {fileID: 1054662584}
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6677388904041018050, guid: ab34ff24223b2bf44bae34e5580f73c2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 940982728687886687}
+    - targetCorrespondingSourceObject: {fileID: 6677388904041018050, guid: ab34ff24223b2bf44bae34e5580f73c2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 940982728687886686}
+    - targetCorrespondingSourceObject: {fileID: 745471996142517821, guid: ab34ff24223b2bf44bae34e5580f73c2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 940982728687886685}
+    - targetCorrespondingSourceObject: {fileID: 745471996142517821, guid: ab34ff24223b2bf44bae34e5580f73c2, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 940982728687886684}
     - targetCorrespondingSourceObject: {fileID: 6158835238779106751, guid: ab34ff24223b2bf44bae34e5580f73c2, type: 3}
       insertIndex: -1
       addedObject: {fileID: 489633196}
   m_SourcePrefab: {fileID: 100100000, guid: ab34ff24223b2bf44bae34e5580f73c2, type: 3}
+--- !u!1 &940982728687886682 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 745471996142517821, guid: ab34ff24223b2bf44bae34e5580f73c2, type: 3}
+  m_PrefabInstance: {fileID: 940982728687886681}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &940982728687886683 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6677388904041018050, guid: ab34ff24223b2bf44bae34e5580f73c2, type: 3}
+  m_PrefabInstance: {fileID: 940982728687886681}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &940982728687886684
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 940982728687886682}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bdcbd1a21c865344a852651c1eb99b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SafeHaven
+--- !u!114 &940982728687886685
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 940982728687886682}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db08500b3c5807d43a07adbcc11d2733, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HavenManager
+--- !u!114 &940982728687886686
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 940982728687886683}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: db08500b3c5807d43a07adbcc11d2733, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HavenManager
+--- !u!114 &940982728687886687
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 940982728687886683}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3bdcbd1a21c865344a852651c1eb99b2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SafeHaven
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
