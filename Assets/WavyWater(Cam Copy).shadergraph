@@ -681,6 +681,20 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
+                    "m_Id": "ee40b9d4fae0409c9a383e5793d29b76"
+                },
+                "m_SlotId": 3
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "a276140e9e3845c7b9551f9faf7ff99e"
+                },
+                "m_SlotId": 2
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
                     "m_Id": "f645755895fc49478f595bd1d76ca6a7"
                 },
                 "m_SlotId": 0
@@ -1089,8 +1103,8 @@
     "m_ObjectId": "0f59a96c1ec548dcb8d0142e4455a723",
     "m_Title": "Waves",
     "m_Position": {
-        "x": -3071.19970703125,
-        "y": -904.7999877929688
+        "x": -3071.333251953125,
+        "y": -903.3331909179688
     }
 }
 
@@ -1380,10 +1394,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -743.2000122070313,
-            "y": -37.59999465942383,
-            "width": 104.0,
-            "height": 33.60002136230469
+            "x": -929.9998779296875,
+            "y": -95.33329010009766,
+            "width": 104.6666259765625,
+            "height": 35.99998474121094
         }
     },
     "m_Slots": [
@@ -1823,7 +1837,7 @@
     "m_PerRendererData": false,
     "m_customAttributes": [],
     "m_Value": {
-        "m_SerializedTexture": "{\"texture\":{\"fileID\":2800000,\"guid\":\"b7ba13a5e51319f4688b6d3232fad50e\",\"type\":3}}",
+        "m_SerializedTexture": "",
         "m_Guid": ""
     },
     "isMainTexture": false,
@@ -1892,10 +1906,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -1086.4000244140625,
-            "y": -3.9999749660491945,
-            "width": 113.60015869140625,
-            "height": 33.59999084472656
+            "x": -1860.0,
+            "y": -84.66667938232422,
+            "width": 114.666748046875,
+            "height": 36.00004959106445
         }
     },
     "m_Slots": [
@@ -2147,8 +2161,8 @@
     "m_ObjectId": "4f186957ed9f4184801b0a5e1f31cd24",
     "m_Title": "Visual",
     "m_Position": {
-        "x": -2634.399658203125,
-        "y": -98.39999389648438
+        "x": -2634.66650390625,
+        "y": -155.99990844726563
     }
 }
 
@@ -2536,10 +2550,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -712.0,
-            "y": -3.9999749660491945,
-            "width": 130.4000244140625,
-            "height": 117.59998321533203
+            "x": -768.6666259765625,
+            "y": -12.666629791259766,
+            "width": 131.3333740234375,
+            "height": 119.99998474121094
         }
     },
     "m_Slots": [
@@ -3279,7 +3293,7 @@
     "m_StageCapability": 3,
     "m_BareResource": false,
     "m_Texture": {
-        "m_SerializedTexture": "{\"texture\":{\"fileID\":2800000,\"guid\":\"8e8f65d0d3bb8b640b1f599eb4d6489b\",\"type\":3}}",
+        "m_SerializedTexture": "",
         "m_Guid": ""
     },
     "m_DefaultType": 0
@@ -3970,13 +3984,13 @@
     },
     "m_Name": "Sample Texture 2D",
     "m_DrawState": {
-        "m_Expanded": false,
+        "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -922.3999633789063,
-            "y": -28.799985885620118,
-            "width": 179.199951171875,
-            "height": 150.39999389648438
+            "x": -1695.3333740234375,
+            "y": -96.66663360595703,
+            "width": 184.666748046875,
+            "height": 251.99996948242188
         }
     },
     "m_Slots": [
@@ -4433,10 +4447,10 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -646.3999633789063,
-            "y": 163.2000274658203,
-            "width": 130.4000244140625,
-            "height": 117.59996032714844
+            "x": -401.9999084472656,
+            "y": 134.00003051757813,
+            "width": 131.33322143554688,
+            "height": 119.99998474121094
         }
     },
     "m_Slots": [
