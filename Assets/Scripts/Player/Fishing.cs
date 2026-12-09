@@ -47,6 +47,9 @@ public class Fishing : MonoBehaviour
     public RectTransform Bar;
     public RectTransform Target;
     [SerializeField] private TMP_Text text;
+    [SerializeField] private GameObject castUI;
+    [SerializeField] private Image castBar;
+    [SerializeField] private TMP_Text DistanceText;
 
     [Header ("Choice")]
     [SerializeField] private GameObject catchChoiceUI;
@@ -60,6 +63,7 @@ public class Fishing : MonoBehaviour
     public float speed = 300f;
 
     private float barWidth;
+    private float CastBarWidth;
     private float direction = 1f;
     private bool isActive = true;
     
@@ -73,6 +77,13 @@ public class Fishing : MonoBehaviour
     // Update is called once per frame
 
     void Start(){
+        SetCastUI(false);
+        if(castBar != null)
+        {
+            RectTransform castBarRect = castBar.rectTransform;
+            CastBarWidth = castBarRect.rect.width;
+            castBar.fillAmount = 1f;
+        }
         if(InspectionText != null)
         {
             InspectionText.gameObject.SetActive(false);
@@ -116,10 +127,11 @@ public class Fishing : MonoBehaviour
         if(Bar != null){
             barWidth = Bar.rect.width;
         }
-        text.color = Color.green;
-        text.fontSize = 36f;
-        text.fontStyle = FontStyles.Bold;
-       
+        if(text != null){
+            text.color = Color.green;
+            text.fontSize = 36f;
+            text.fontStyle = FontStyles.Bold;
+        }
     }
     void Update()
     {
@@ -127,6 +139,7 @@ public class Fishing : MonoBehaviour
         {
             isCharging = false;
             chargeTimer = 0f;
+            SetCastUI(false);
             if(castIndicator != null)
             {
                 castIndicator.enabled = false;
@@ -200,6 +213,8 @@ public class Fishing : MonoBehaviour
         {
             isCharging = true;
             chargeTimer = 0f;
+            SetCastUI(true);
+            UpdateCastUI();
             if(castIndicator != null){
                 castIndicator.enabled = true;
             }
@@ -208,13 +223,45 @@ public class Fishing : MonoBehaviour
         {
             chargeTimer += Time.deltaTime;
             chargeTimer = Mathf.Clamp(chargeTimer, 0f, MaxChargeTime);
+            UpdateCastUI();
             UpdateCastIndicator(chargeTimer / MaxChargeTime * maxCastDistance);
         }
         if (Input.GetKeyUp(KeyCode.Space))
         {
             isCharging = false;
+            SetCastUI(false);
             CastLine();
             canCast = false;
+        }
+    }
+    private void SetCastUI(bool visible)
+    {
+        if(castUI != null)
+        {
+            castUI.SetActive(visible);
+        }
+        else if(castBar != null)
+        {
+            castBar.gameObject.SetActive(visible);
+        }
+    }
+    private float GetCastDistance()
+    {
+        return MaxChargeTime > 0f ? Mathf.Clamp01(chargeTimer / MaxChargeTime) : 1f;
+
+    }
+    private void UpdateCastUI()
+    {
+        float chargePercent = GetCastDistance();
+        if(castBar != null)
+        {
+            RectTransform castBarRect = castBar.rectTransform;
+            castBarRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, CastBarWidth * chargePercent);
+            
+        }
+        if(DistanceText != null)
+        {
+            DistanceText.text = $"Cast Distance: {chargePercent * maxCastDistance:0.0}m / {maxCastDistance:0.0}m";
         }
     }
     void CastLine()
