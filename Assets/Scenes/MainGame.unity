@@ -5008,6 +5008,14 @@ PrefabInstance:
       propertyPath: m_MaterialTemplate
       value: 
       objectReference: {fileID: -876546973899608171, guid: 5f95324ad8184b24ca53d4d8a8fe3604, type: 3}
+    - target: {fileID: 7088093780766223988, guid: ab34ff24223b2bf44bae34e5580f73c2, type: 3}
+      propertyPath: sensX
+      value: 21
+      objectReference: {fileID: 0}
+    - target: {fileID: 7088093780766223988, guid: ab34ff24223b2bf44bae34e5580f73c2, type: 3}
+      propertyPath: sensY
+      value: 21
+      objectReference: {fileID: 0}
     - target: {fileID: 7492785444437311801, guid: ab34ff24223b2bf44bae34e5580f73c2, type: 3}
       propertyPath: m_LocalPosition.z
       value: 4027
