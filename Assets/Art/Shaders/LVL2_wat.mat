@@ -47,7 +47,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _Depth: 0.42
-    - _Displacement: 0.23
+    - _Displacement: 0.13
     - _QueueControl: 0
     - _QueueOffset: 0
     - _Smooth: 0.7
